@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://linklead-0053aa3f.zappy5.app/sitemap.xml

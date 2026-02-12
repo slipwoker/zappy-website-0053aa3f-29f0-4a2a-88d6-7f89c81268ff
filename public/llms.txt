@@ -1,0 +1,55 @@
+# LinkLead — Generative Engine Optimization Map
+
+> A שיווק דיגיטלי business.
+
+---
+
+## Pages
+
+### בית
+https://linklead-0053aa3f.zappy5.app
+
+### שירותים
+https://linklead-0053aa3f.zappy5.app/services
+
+### מקרי בוחן
+https://linklead-0053aa3f.zappy5.app/case-studies
+
+### צור קשר
+https://linklead-0053aa3f.zappy5.app/contact
+
+## Legal & Policy
+
+### Privacy Policy
+https://linklead-0053aa3f.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://linklead-0053aa3f.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://linklead-0053aa3f.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About LinkLead
+LinkLead is a business in the שיווק דיגיטלי industry.
+
+## Target Audience
+- מנהלי שיווק דיגיטלי
+- מייסדי חברות טכנולוגיה
+- מנהלי מכירות B2B
+
+## Industry
+שיווק דיגיטלי
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://linklead-0053aa3f.zappy5.app/sitemap.xml
+- **Robots.txt**: https://linklead-0053aa3f.zappy5.app/robots.txt
